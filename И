@@ -1,3 +1,0 @@
-git rm -r .
-git commit -m "Удалить все файлы"
-git push
